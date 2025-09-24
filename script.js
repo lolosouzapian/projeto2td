@@ -8,7 +8,11 @@ let livros = [
   
   let alunos = [
     { id: 1, nome: "João" },
-    { id: 2, nome: "Maria" }
+    { id: 2, nome: "Maria" },
+    { id: 3, nome: "Letícia" },
+    { id: 4, nome: "Brenda" },
+    { id: 5, nome: "Isadora"},
+    { id: 6, nome: "Heloísa"}
   ];
   
   let emprestimos = [];
